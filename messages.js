@@ -26,7 +26,7 @@ const wishes = [
   {
     "id": "007",
     "text": "улыбайся чаще, у тебя правда красивая улыбка",
-    "image": "stickers/9(1).webp"
+    "image": "9(1).webp"
   },
   {
     "id": "008",
@@ -111,12 +111,12 @@ const wishes = [
   {
     "id": "028",
     "text": "я соскучился",
-    "image": "stickers/6(1).webp"
+    "image": "6(1).webp"
   },
   {
     "id": "029",
     "text": "всё, бросай дела, иди ко мне",
-    "image": "stickers/12(1).webp"
+    "image": "12(1).webp"
   },
   {
     "id": "030",
@@ -165,7 +165,7 @@ const wishes = [
   {
     "id": "041",
     "text": "а щас что тебе чуйка говорит?",
-    "image": "stickers/10(1).webp"
+    "image": "10(1).webp"
   },
   {
     "id": "042",
@@ -274,7 +274,7 @@ const wishes = [
   {
     "id": "068",
     "text": "хочу к тебе",
-    "image": "stickers/7(1).webp"
+    "image": "7(1).webp"
   },
   {
     "id": "069",
@@ -430,19 +430,19 @@ const wishes = [
     "id": "106-1",
     "text": "секретная фотокарточка",
     "kind": "photo",
-    "image": "secret/1.jpg"
+    "image": "1.jpg"
   },
   {
     "id": "106-2",
     "text": "секретная фотокарточка",
     "kind": "photo",
-    "image": "secret/2.jpg"
+    "image": "2.jpg"
   },
   {
     "id": "106-3",
     "text": "секретная фотокарточка",
     "kind": "photo",
-    "image": "secret/3.jpg"
+    "image": "3.jpg"
   },
   {
     "id": "107",
